@@ -1,0 +1,370 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0"
+  xmlns:excerpt="http://wordpress.org/export/1.2/excerpt/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns:wp="http://wordpress.org/export/1.2/">
+  <channel>
+    <title>Jibin George Sebastian</title>
+    <description>Official Personal Brand Website Content Export</description>
+    <language>en-US</language>
+    <wp:wxr_version>1.2</wp:wxr_version>
+    
+    <item>
+      <title>Home</title>
+      <wp:post_id>101</wp:post_id>
+      <wp:post_name>home</wp:post_name>
+      <wp:status>publish</wp:status>
+      <wp:post_type>page</wp:post_type>
+      <content:encoded><![CDATA[]]></content:encoded>
+    </item>
+    <item>
+      <title>About</title>
+      <wp:post_id>102</wp:post_id>
+      <wp:post_name>about</wp:post_name>
+      <wp:status>publish</wp:status>
+      <wp:post_type>page</wp:post_type>
+      <content:encoded><![CDATA[<p>Jibin George Sebastian is an entrepreneur and creative professional whose journey connects business, technology, music composition and entertainment.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Business</title>
+      <wp:post_id>103</wp:post_id>
+      <wp:post_name>business</wp:post_name>
+      <wp:status>publish</wp:status>
+      <wp:post_type>page</wp:post_type>
+      <content:encoded><![CDATA[<p>eBrands Global Services (Director), 20DB Productions LLP (Incorporated 22 Feb 2013), Beat of Indian Youth, and News 24 Hours.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Music &amp; Film</title>
+      <wp:post_id>104</wp:post_id>
+      <wp:post_name>music-film</wp:post_name>
+      <wp:status>publish</wp:status>
+      <wp:post_type>page</wp:post_type>
+      <content:encoded><![CDATA[<p>Filterable verified discography and filmography (2009–2024).</p>]]></content:encoded>
+      <wp:postmeta>
+        <wp:meta_key>_wp_page_template</wp:meta_key>
+        <wp:meta_value><![CDATA[page-music-film.php]]></wp:meta_value>
+      </wp:postmeta>
+    </item>
+    <item>
+      <title>Projects</title>
+      <wp:post_id>105</wp:post_id>
+      <wp:post_name>projects</wp:post_name>
+      <wp:status>publish</wp:status>
+      <wp:post_type>page</wp:post_type>
+      <content:encoded><![CDATA[<p>Featured project spotlights: Unbridled, Rakshapurushan, Beat of Indian Youth, Poradidam & Juta Haunsla, and Elza.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Awards</title>
+      <wp:post_id>106</wp:post_id>
+      <wp:post_name>awards</wp:post_name>
+      <wp:status>publish</wp:status>
+      <wp:post_type>page</wp:post_type>
+      <content:encoded><![CDATA[<p>Documented honors and verification status.</p>]]></content:encoded>
+      <wp:postmeta>
+        <wp:meta_key>_wp_page_template</wp:meta_key>
+        <wp:meta_value><![CDATA[page-awards.php]]></wp:meta_value>
+      </wp:postmeta>
+    </item>
+    <item>
+      <title>Media</title>
+      <wp:post_id>107</wp:post_id>
+      <wp:post_name>media</wp:post_name>
+      <wp:status>publish</wp:status>
+      <wp:post_type>page</wp:post_type>
+      <content:encoded><![CDATA[<p>TEDxSubhashPark talk 'From Kochi to Hollywood' and documented press coverage in The New Indian Express and The Times of India.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Journal</title>
+      <wp:post_id>108</wp:post_id>
+      <wp:post_name>journal</wp:post_name>
+      <wp:status>publish</wp:status>
+      <wp:post_type>page</wp:post_type>
+      <content:encoded><![CDATA[<p>Editorial insights across entrepreneurship, music, film, and technology.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Contact</title>
+      <wp:post_id>109</wp:post_id>
+      <wp:post_name>contact</wp:post_name>
+      <wp:status>publish</wp:status>
+      <wp:post_type>page</wp:post_type>
+      <content:encoded><![CDATA[<p>Secure professional enquiry channel.</p>]]></content:encoded>
+      <wp:postmeta>
+        <wp:meta_key>_wp_page_template</wp:meta_key>
+        <wp:meta_value><![CDATA[page-contact.php]]></wp:meta_value>
+      </wp:postmeta>
+    </item>
+    <item>
+      <title>Unbridled (2017)</title>
+      <wp:post_id>110</wp:post_id>
+      <wp:post_name>unbridled</wp:post_name>
+      <wp:status>publish</wp:status>
+      <wp:post_type>page</wp:post_type>
+      <content:encoded><![CDATA[<p>Original song composition: 'Sometimes I Can't Relate' for the Hollywood feature film Unbridled.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Rakshapurushan (2019)</title>
+      <wp:post_id>111</wp:post_id>
+      <wp:post_name>rakshapurushan</wp:post_name>
+      <wp:status>publish</wp:status>
+      <wp:post_type>page</wp:post_type>
+      <content:encoded><![CDATA[<p>Composer and lyricist credits for 'Parayu Engu Nee' (Vijay Yesudas) and 'Pranayam En Kanavil' (Najim Arshad).</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Beat of Indian Youth</title>
+      <wp:post_id>112</wp:post_id>
+      <wp:post_name>beat-of-indian-youth</wp:post_name>
+      <wp:status>publish</wp:status>
+      <wp:post_type>page</wp:post_type>
+      <content:encoded><![CDATA[<p>Unity in Diversity — 13 songs across 9 languages, Dr. A.P.J. Abdul Kalam poetry contribution, and 2015 Limca Book of Records entry.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Poradidam &amp; Juta Haunsla</title>
+      <wp:post_id>113</wp:post_id>
+      <wp:post_name>poradidam-juta-haunsla</wp:post_name>
+      <wp:status>publish</wp:status>
+      <wp:post_type>page</wp:post_type>
+      <content:encoded><![CDATA[<p>2020 six-language COVID-19 resilience music project featured in The Times of India.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Elza</title>
+      <wp:post_id>114</wp:post_id>
+      <wp:post_name>elza</wp:post_name>
+      <wp:status>publish</wp:status>
+      <wp:post_type>page</wp:post_type>
+      <content:encoded><![CDATA[<p>Multilingual musical film directed by Saan with documented tracks and international session musicians.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>The Divine Love</title>
+      <wp:post_id>115</wp:post_id>
+      <wp:post_name>the-divine-love</wp:post_name>
+      <wp:status>publish</wp:status>
+      <wp:post_type>jgs_release</wp:post_type>
+      <excerpt:encoded><![CDATA[Debut Malayalam EP marking Jibin George Sebastian's formal entry into professional music composition.]]></excerpt:encoded>
+      <content:encoded><![CDATA[Debut Malayalam EP marking Jibin George Sebastian's formal entry into professional music composition.]]></content:encoded>
+      <wp:postmeta><wp:meta_key>_jgs_year</wp:meta_key><wp:meta_value><![CDATA[2009]]></wp:meta_value></wp:postmeta>
+      <wp:postmeta><wp:meta_key>_jgs_category</wp:meta_key><wp:meta_value><![CDATA[independent]]></wp:meta_value></wp:postmeta>
+      <wp:postmeta><wp:meta_key>_jgs_role</wp:meta_key><wp:meta_value><![CDATA[Composer & Artist]]></wp:meta_value></wp:postmeta>
+      <wp:postmeta><wp:meta_key>_jgs_collaborators</wp:meta_key><wp:meta_value><![CDATA[Independent Malayalam Release]]></wp:meta_value></wp:postmeta>
+      <wp:postmeta><wp:meta_key>_jgs_official_url</wp:meta_key><wp:meta_value><![CDATA[https://music.apple.com/us/artist/jibin-george-sebastian/1464146686]]></wp:meta_value></wp:postmeta>
+    </item>
+    <item>
+      <title>Beat of Indian Youth</title>
+      <wp:post_id>116</wp:post_id>
+      <wp:post_name>beat-of-indian-youth</wp:post_name>
+      <wp:status>publish</wp:status>
+      <wp:post_type>jgs_release</wp:post_type>
+      <excerpt:encoded><![CDATA[Multilingual national music initiative featuring 13 songs across 9 Indian languages addressing social issues and unity; Limca Book of Records 2015 entry.]]></excerpt:encoded>
+      <content:encoded><![CDATA[Multilingual national music initiative featuring 13 songs across 9 Indian languages addressing social issues and unity; Limca Book of Records 2015 entry.]]></content:encoded>
+      <wp:postmeta><wp:meta_key>_jgs_year</wp:meta_key><wp:meta_value><![CDATA[2013]]></wp:meta_value></wp:postmeta>
+      <wp:postmeta><wp:meta_key>_jgs_category</wp:meta_key><wp:meta_value><![CDATA[multilingual]]></wp:meta_value></wp:postmeta>
+      <wp:postmeta><wp:meta_key>_jgs_role</wp:meta_key><wp:meta_value><![CDATA[Main Coordinator & Composer]]></wp:meta_value></wp:postmeta>
+      <wp:postmeta><wp:meta_key>_jgs_collaborators</wp:meta_key><wp:meta_value><![CDATA[Dr. A.P.J. Abdul Kalam (Poems: 'The Vision' / 'Hindustan'), Sajeev Sarathie, Krishna Raaj Kumar, Vinod Bhavnani]]></wp:meta_value></wp:postmeta>
+      <wp:postmeta><wp:meta_key>_jgs_official_url</wp:meta_key><wp:meta_value><![CDATA[http://www.beatofindianyouth.in]]></wp:meta_value></wp:postmeta>
+    </item>
+    <item>
+      <title>AAP Song</title>
+      <wp:post_id>117</wp:post_id>
+      <wp:post_name>aap-song</wp:post_name>
+      <wp:status>publish</wp:status>
+      <wp:post_type>jgs_release</wp:post_type>
+      <excerpt:encoded><![CDATA[Hindi musical single composed and released by Jibin George Sebastian.]]></excerpt:encoded>
+      <content:encoded><![CDATA[Hindi musical single composed and released by Jibin George Sebastian.]]></content:encoded>
+      <wp:postmeta><wp:meta_key>_jgs_year</wp:meta_key><wp:meta_value><![CDATA[2014]]></wp:meta_value></wp:postmeta>
+      <wp:postmeta><wp:meta_key>_jgs_category</wp:meta_key><wp:meta_value><![CDATA[independent]]></wp:meta_value></wp:postmeta>
+      <wp:postmeta><wp:meta_key>_jgs_role</wp:meta_key><wp:meta_value><![CDATA[Composer]]></wp:meta_value></wp:postmeta>
+      <wp:postmeta><wp:meta_key>_jgs_collaborators</wp:meta_key><wp:meta_value><![CDATA[Independent Single Release]]></wp:meta_value></wp:postmeta>
+      <wp:postmeta><wp:meta_key>_jgs_official_url</wp:meta_key><wp:meta_value><![CDATA[https://music.apple.com/us/artist/jibin-george-sebastian/1464146686]]></wp:meta_value></wp:postmeta>
+    </item>
+    <item>
+      <title>Your Turn</title>
+      <wp:post_id>118</wp:post_id>
+      <wp:post_name>your-turn</wp:post_name>
+      <wp:status>publish</wp:status>
+      <wp:post_type>jgs_release</wp:post_type>
+      <excerpt:encoded><![CDATA[Early-to-mid career film composer credit recorded in international filmography directories.]]></excerpt:encoded>
+      <content:encoded><![CDATA[Early-to-mid career film composer credit recorded in international filmography directories.]]></content:encoded>
+      <wp:postmeta><wp:meta_key>_jgs_year</wp:meta_key><wp:meta_value><![CDATA[2016]]></wp:meta_value></wp:postmeta>
+      <wp:postmeta><wp:meta_key>_jgs_category</wp:meta_key><wp:meta_value><![CDATA[film]]></wp:meta_value></wp:postmeta>
+      <wp:postmeta><wp:meta_key>_jgs_role</wp:meta_key><wp:meta_value><![CDATA[Composer]]></wp:meta_value></wp:postmeta>
+      <wp:postmeta><wp:meta_key>_jgs_collaborators</wp:meta_key><wp:meta_value><![CDATA[Documented Filmography Credit (IMDb nm7735708)]]></wp:meta_value></wp:postmeta>
+      <wp:postmeta><wp:meta_key>_jgs_official_url</wp:meta_key><wp:meta_value><![CDATA[https://www.imdb.com/name/nm7735708/]]></wp:meta_value></wp:postmeta>
+    </item>
+    <item>
+      <title>Unbridled</title>
+      <wp:post_id>119</wp:post_id>
+      <wp:post_name>unbridled</wp:post_name>
+      <wp:status>publish</wp:status>
+      <wp:post_type>jgs_release</wp:post_type>
+      <excerpt:encoded><![CDATA[Composed the original motion picture song 'Sometimes I Can't Relate' for the Hollywood feature film Unbridled (reported US CFF Best Song 2017).]]></excerpt:encoded>
+      <content:encoded><![CDATA[Composed the original motion picture song 'Sometimes I Can't Relate' for the Hollywood feature film Unbridled (reported US CFF Best Song 2017).]]></content:encoded>
+      <wp:postmeta><wp:meta_key>_jgs_year</wp:meta_key><wp:meta_value><![CDATA[2017]]></wp:meta_value></wp:postmeta>
+      <wp:postmeta><wp:meta_key>_jgs_category</wp:meta_key><wp:meta_value><![CDATA[film]]></wp:meta_value></wp:postmeta>
+      <wp:postmeta><wp:meta_key>_jgs_role</wp:meta_key><wp:meta_value><![CDATA[Composer — Original Song ('Sometimes I Can't Relate')]]></wp:meta_value></wp:postmeta>
+      <wp:postmeta><wp:meta_key>_jgs_collaborators</wp:meta_key><wp:meta_value><![CDATA[Addie Nicole (Vocals), Chris Hardy / David Hardy (Lyricist); Film starring Eric Roberts, Téa Mckay, T.C. Stallings]]></wp:meta_value></wp:postmeta>
+      <wp:postmeta><wp:meta_key>_jgs_official_url</wp:meta_key><wp:meta_value><![CDATA[https://www.imdb.com/name/nm7735708/]]></wp:meta_value></wp:postmeta>
+    </item>
+    <item>
+      <title>Rakshapurushan</title>
+      <wp:post_id>120</wp:post_id>
+      <wp:post_name>rakshapurushan</wp:post_name>
+      <wp:status>publish</wp:status>
+      <wp:post_type>jgs_release</wp:post_type>
+      <excerpt:encoded><![CDATA[Malayalam feature film featuring two documented songs composed and penned by Jibin George Sebastian, sung by Vijay Yesudas and Najim Arshad.]]></excerpt:encoded>
+      <content:encoded><![CDATA[Malayalam feature film featuring two documented songs composed and penned by Jibin George Sebastian, sung by Vijay Yesudas and Najim Arshad.]]></content:encoded>
+      <wp:postmeta><wp:meta_key>_jgs_year</wp:meta_key><wp:meta_value><![CDATA[2019]]></wp:meta_value></wp:postmeta>
+      <wp:postmeta><wp:meta_key>_jgs_category</wp:meta_key><wp:meta_value><![CDATA[film]]></wp:meta_value></wp:postmeta>
+      <wp:postmeta><wp:meta_key>_jgs_role</wp:meta_key><wp:meta_value><![CDATA[Music Composer & Lyricist ('Parayu Engu Nee', 'Pranayam En Kanavil')]]></wp:meta_value></wp:postmeta>
+      <wp:postmeta><wp:meta_key>_jgs_collaborators</wp:meta_key><wp:meta_value><![CDATA[Vijay Yesudas (Vocals), Najim Arshad (Vocals); Coral Reef Productions; Zee Music Company]]></wp:meta_value></wp:postmeta>
+      <wp:postmeta><wp:meta_key>_jgs_official_url</wp:meta_key><wp:meta_value><![CDATA[https://music.apple.com/us/artist/jibin-george-sebastian/1464146686]]></wp:meta_value></wp:postmeta>
+    </item>
+    <item>
+      <title>Poradidam</title>
+      <wp:post_id>121</wp:post_id>
+      <wp:post_name>poradidam</wp:post_name>
+      <wp:status>publish</wp:status>
+      <wp:post_type>jgs_release</wp:post_type>
+      <excerpt:encoded><![CDATA[Malayalam single released July 1, 2020 as part of a multilingual morale project during COVID-19; featured by The Times of India.]]></excerpt:encoded>
+      <content:encoded><![CDATA[Malayalam single released July 1, 2020 as part of a multilingual morale project during COVID-19; featured by The Times of India.]]></content:encoded>
+      <wp:postmeta><wp:meta_key>_jgs_year</wp:meta_key><wp:meta_value><![CDATA[2020]]></wp:meta_value></wp:postmeta>
+      <wp:postmeta><wp:meta_key>_jgs_category</wp:meta_key><wp:meta_value><![CDATA[multilingual]]></wp:meta_value></wp:postmeta>
+      <wp:postmeta><wp:meta_key>_jgs_role</wp:meta_key><wp:meta_value><![CDATA[Composer & Lyricist]]></wp:meta_value></wp:postmeta>
+      <wp:postmeta><wp:meta_key>_jgs_collaborators</wp:meta_key><wp:meta_value><![CDATA[Najim Arshad (Vocals), Krishna Raaj (Producer), Ousepachan Vazhayil (Mixing), Sherman De Vries (Mastering)]]></wp:meta_value></wp:postmeta>
+      <wp:postmeta><wp:meta_key>_jgs_official_url</wp:meta_key><wp:meta_value><![CDATA[https://timesofindia.indiatimes.com/entertainment/malayalam/music/composer-jibin-george-sebastian-comes-up-with-multilingual-project/articleshow/77162670.cms]]></wp:meta_value></wp:postmeta>
+    </item>
+    <item>
+      <title>Juta Haunsla</title>
+      <wp:post_id>122</wp:post_id>
+      <wp:post_name>juta-haunsla</wp:post_name>
+      <wp:status>publish</wp:status>
+      <wp:post_type>jgs_release</wp:post_type>
+      <excerpt:encoded><![CDATA[Hindi counterpart to Poradidam within the 2020 multilingual resilience music initiative alongside Tamil, Marathi, Kannada, and Telugu versions.]]></excerpt:encoded>
+      <content:encoded><![CDATA[Hindi counterpart to Poradidam within the 2020 multilingual resilience music initiative alongside Tamil, Marathi, Kannada, and Telugu versions.]]></content:encoded>
+      <wp:postmeta><wp:meta_key>_jgs_year</wp:meta_key><wp:meta_value><![CDATA[2020]]></wp:meta_value></wp:postmeta>
+      <wp:postmeta><wp:meta_key>_jgs_category</wp:meta_key><wp:meta_value><![CDATA[multilingual]]></wp:meta_value></wp:postmeta>
+      <wp:postmeta><wp:meta_key>_jgs_role</wp:meta_key><wp:meta_value><![CDATA[Composer]]></wp:meta_value></wp:postmeta>
+      <wp:postmeta><wp:meta_key>_jgs_collaborators</wp:meta_key><wp:meta_value><![CDATA[Alamgir Khan (Vocals), Sajeev Sarathie (Lyrics), Krishna Raaj (Producer), Sherman De Vries (Mastering)]]></wp:meta_value></wp:postmeta>
+      <wp:postmeta><wp:meta_key>_jgs_official_url</wp:meta_key><wp:meta_value><![CDATA[https://timesofindia.indiatimes.com/entertainment/malayalam/music/composer-jibin-george-sebastian-comes-up-with-multilingual-project/articleshow/77162670.cms]]></wp:meta_value></wp:postmeta>
+    </item>
+    <item>
+      <title>Elza</title>
+      <wp:post_id>123</wp:post_id>
+      <wp:post_name>elza</wp:post_name>
+      <wp:status>publish</wp:status>
+      <wp:post_type>jgs_release</wp:post_type>
+      <excerpt:encoded><![CDATA[Ambitious multilingual musical film directed by Saan featuring documented compositions by Jibin George Sebastian and global session instrumentalists.]]></excerpt:encoded>
+      <content:encoded><![CDATA[Ambitious multilingual musical film directed by Saan featuring documented compositions by Jibin George Sebastian and global session instrumentalists.]]></content:encoded>
+      <wp:postmeta><wp:meta_key>_jgs_year</wp:meta_key><wp:meta_value><![CDATA[2022]]></wp:meta_value></wp:postmeta>
+      <wp:postmeta><wp:meta_key>_jgs_category</wp:meta_key><wp:meta_value><![CDATA[film]]></wp:meta_value></wp:postmeta>
+      <wp:postmeta><wp:meta_key>_jgs_role</wp:meta_key><wp:meta_value><![CDATA[Music Composer (Documented Soundtrack Releases)]]></wp:meta_value></wp:postmeta>
+      <wp:postmeta><wp:meta_key>_jgs_collaborators</wp:meta_key><wp:meta_value><![CDATA[Director Saan; Vineeth Sreenivasan, Najim Arshad, Nithya Mammen, Alamgir Khan; International musicians from Poland, Venezuela, Italy & Turkey]]></wp:meta_value></wp:postmeta>
+      <wp:postmeta><wp:meta_key>_jgs_official_url</wp:meta_key><wp:meta_value><![CDATA[https://music.apple.com/us/artist/jibin-george-sebastian/1464146686]]></wp:meta_value></wp:postmeta>
+    </item>
+    <item>
+      <title>Choices</title>
+      <wp:post_id>124</wp:post_id>
+      <wp:post_name>choices</wp:post_name>
+      <wp:status>publish</wp:status>
+      <wp:post_type>jgs_release</wp:post_type>
+      <excerpt:encoded><![CDATA[2024 Original Motion Picture Song single released by Jibin George Sebastian on international streaming platforms.]]></excerpt:encoded>
+      <content:encoded><![CDATA[2024 Original Motion Picture Song single released by Jibin George Sebastian on international streaming platforms.]]></content:encoded>
+      <wp:postmeta><wp:meta_key>_jgs_year</wp:meta_key><wp:meta_value><![CDATA[2024]]></wp:meta_value></wp:postmeta>
+      <wp:postmeta><wp:meta_key>_jgs_category</wp:meta_key><wp:meta_value><![CDATA[film]]></wp:meta_value></wp:postmeta>
+      <wp:postmeta><wp:meta_key>_jgs_role</wp:meta_key><wp:meta_value><![CDATA[Composer & Artist]]></wp:meta_value></wp:postmeta>
+      <wp:postmeta><wp:meta_key>_jgs_collaborators</wp:meta_key><wp:meta_value><![CDATA[Original Motion Picture Song Release]]></wp:meta_value></wp:postmeta>
+      <wp:postmeta><wp:meta_key>_jgs_official_url</wp:meta_key><wp:meta_value><![CDATA[https://music.apple.com/us/artist/jibin-george-sebastian/1464146686]]></wp:meta_value></wp:postmeta>
+    </item>
+    <item>
+      <title>All India Fame Music Award</title>
+      <wp:post_id>125</wp:post_id>
+      <wp:status>publish</wp:status>
+      <wp:post_type>jgs_award</wp:post_type>
+      <content:encoded><![CDATA[Reported first-place recognition among 1,000+ nationwide entries for the Tamil track 'Vaa Vaa Jaikalam'.]]></content:encoded>
+      <wp:postmeta><wp:meta_key>_jgs_award_year</wp:meta_key><wp:meta_value><![CDATA[2013]]></wp:meta_value></wp:postmeta>
+      <wp:postmeta><wp:meta_key>_jgs_award_category</wp:meta_key><wp:meta_value><![CDATA[First Place — Music Composition ('Vaa Vaa Jaikalam')]]></wp:meta_value></wp:postmeta>
+      <wp:postmeta><wp:meta_key>_jgs_award_project</wp:meta_key><wp:meta_value><![CDATA[Beat of Indian Youth (Tamil Track)]]></wp:meta_value></wp:postmeta>
+      <wp:postmeta><wp:meta_key>_jgs_award_status</wp:meta_key><wp:meta_value><![CDATA[Reported in Press & Biographical Profiles · Certificate Upload Pending]]></wp:meta_value></wp:postmeta>
+    </item>
+    <item>
+      <title>Limca Book of Records</title>
+      <wp:post_id>126</wp:post_id>
+      <wp:status>publish</wp:status>
+      <wp:post_type>jgs_award</wp:post_type>
+      <content:encoded><![CDATA[Recognized for producing 13 songs across 9 Indian languages under a single thematic umbrella celebrating unity.]]></content:encoded>
+      <wp:postmeta><wp:meta_key>_jgs_award_year</wp:meta_key><wp:meta_value><![CDATA[2015]]></wp:meta_value></wp:postmeta>
+      <wp:postmeta><wp:meta_key>_jgs_award_category</wp:meta_key><wp:meta_value><![CDATA[National Record — Multilingual Musical Initiative]]></wp:meta_value></wp:postmeta>
+      <wp:postmeta><wp:meta_key>_jgs_award_project</wp:meta_key><wp:meta_value><![CDATA[Beat of Indian Youth (13 Songs in 9 Languages)]]></wp:meta_value></wp:postmeta>
+      <wp:postmeta><wp:meta_key>_jgs_award_status</wp:meta_key><wp:meta_value><![CDATA[Documented in Press & TEDx Profile · Official Certificate Pending]]></wp:meta_value></wp:postmeta>
+    </item>
+    <item>
+      <title>United States Christian Film Festival (US CFF)</title>
+      <wp:post_id>127</wp:post_id>
+      <wp:status>publish</wp:status>
+      <wp:post_type>jgs_award</wp:post_type>
+      <content:encoded><![CDATA[International festival recognition associated with the original motion picture song composed for the Hollywood film Unbridled.]]></content:encoded>
+      <wp:postmeta><wp:meta_key>_jgs_award_year</wp:meta_key><wp:meta_value><![CDATA[2017]]></wp:meta_value></wp:postmeta>
+      <wp:postmeta><wp:meta_key>_jgs_award_category</wp:meta_key><wp:meta_value><![CDATA[Best Song]]></wp:meta_value></wp:postmeta>
+      <wp:postmeta><wp:meta_key>_jgs_award_project</wp:meta_key><wp:meta_value><![CDATA[Unbridled — 'Sometimes I Can't Relate']]></wp:meta_value></wp:postmeta>
+      <wp:postmeta><wp:meta_key>_jgs_award_status</wp:meta_key><wp:meta_value><![CDATA[Reported in TEDx & Press Profiles · Official Evidence Pending]]></wp:meta_value></wp:postmeta>
+    </item>
+    <item>
+      <title>From Kochi to Hollywood: Purpose-Driven Execution Across Borders</title>
+      <wp:post_id>128</wp:post_id>
+      <wp:post_name>art-kochi-hollywood</wp:post_name>
+      <wp:status>publish</wp:status>
+      <wp:post_type>post</wp:post_type>
+      <category domain="category" nicename="entrepreneurship"><![CDATA[Entrepreneurship]]></category>
+      <excerpt:encoded><![CDATA[An editorial examination of the central themes presented in Jibin George Sebastian's TEDxSubhashPark talk connecting technology ventures in Kerala with international cinema.]]></excerpt:encoded>
+      <content:encoded><![CDATA[<p>In his TEDxSubhashPark address, <em>From Kochi to Hollywood</em>, Jibin George Sebastian outlined how asking a fundamental question about long-term purpose shaped his transition from regional entrepreneurship to composing for an American feature film.</p><p>Rather than treating business and art as competing tracks, his trajectory illustrates how structured project coordination—honed through digital ventures such as eBrands Global Services and 20DB Productions LLP—supports ambitious creative collaborations across borders.</p><p><em>Editorial note: Summarized from publicly documented TEDxSubhashPark talk themes; not a verbatim transcript or invented personal quotation.</em></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Scoring Unity in Diversity: The Architecture of a 9-Language Album</title>
+      <wp:post_id>129</wp:post_id>
+      <wp:post_name>art-unity-diversity</wp:post_name>
+      <wp:status>publish</wp:status>
+      <wp:post_type>post</wp:post_type>
+      <category domain="category" nicename="music"><![CDATA[Music Composition]]></category>
+      <excerpt:encoded><![CDATA[How coordinating 13 songs across 9 Indian languages for Beat of Indian Youth established a blueprint for collaborative multilingual production.]]></excerpt:encoded>
+      <content:encoded><![CDATA[<p>Producing a cohesive thematic album across nine languages requires balancing distinct linguistic cadences, regional vocal traditions, and shared melodic motifs.</p><p>Coordinated in Kochi with fellow organizers and enriched by poetry contributed by former President Dr. A.P.J. Abdul Kalam, <em>Beat of Indian Youth</em> demonstrated how independent music initiatives can scale nationally and earn recognition such as a 2015 Limca Book of Records listing.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Building Digital Infrastructure from Kerala for Global Clients</title>
+      <wp:post_id>130</wp:post_id>
+      <wp:post_name>art-digital-leadership</wp:post_name>
+      <wp:status>publish</wp:status>
+      <wp:post_type>post</wp:post_type>
+      <category domain="category" nicename="business"><![CDATA[Business Leadership]]></category>
+      <excerpt:encoded><![CDATA[How eBrands Global Services grew from its 2013 founding in Kochi into a multidisciplinary web, mobile, and digital branding partner.]]></excerpt:encoded>
+      <content:encoded><![CDATA[<p>Founded in 2013 in Kochi, eBrands Global Services focuses on custom web design and development, e-commerce architecture, OTT platforms, mobile applications, and digital branding.</p><p>Operating at the intersection of creative storytelling and reliable engineering allows leadership teams to serve both enterprise businesses and media-driven organizations with consistent technical execution.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Poradidam &amp; Juta Haunsla: Cross-Border Studio Collaboration During 2020</title>
+      <wp:post_id>131</wp:post_id>
+      <wp:post_name>art-pandemic-music</wp:post_name>
+      <wp:status>publish</wp:status>
+      <wp:post_type>post</wp:post_type>
+      <category domain="category" nicename="collaborations"><![CDATA[Collaborations]]></category>
+      <excerpt:encoded><![CDATA[Insights from the six-language 2020 resilience initiative uniting vocalists and mastering engineers across India and international studios.]]></excerpt:encoded>
+      <content:encoded><![CDATA[<p>Released during the height of 2020 lockdown restrictions, <em>Poradidam</em> (Malayalam) and <em>Juta Haunsla</em> (Hindi) expanded into Tamil, Marathi, Kannada, and Telugu versions—demonstrating how remote production pipelines and shared purpose can connect artists across states and countries.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Combining Indian Classical Instrumentation with Global Session Musicians</title>
+      <wp:post_id>132</wp:post_id>
+      <wp:post_name>art-global-scoring</wp:post_name>
+      <wp:status>publish</wp:status>
+      <wp:post_type>post</wp:post_type>
+      <category domain="category" nicename="film"><![CDATA[Film & Entertainment]]></category>
+      <excerpt:encoded><![CDATA[Examining the international instrumentation credits on Elza, bridging Indian bansuri with musicians from Poland, Venezuela, Italy, and Turkey.]]></excerpt:encoded>
+      <content:encoded><![CDATA[<p>The documented credits for the musical film <em>Elza</em> showcase a cross-continental ensemble: Rajat Prasanna on bansuri alongside bass guitar from Venezuela (Hector Ruano), saxophone from Italy (Manuel Trabucco), electric guitar from Turkey (Matthew Brett), and rap vocals from Poland (Wojtek).</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Where Software Engineering Meets Sound Production</title>
+      <wp:post_id>133</wp:post_id>
+      <wp:post_name>art-tech-media</wp:post_name>
+      <wp:status>publish</wp:status>
+      <wp:post_type>post</wp:post_type>
+      <category domain="category" nicename="technology"><![CDATA[Technology & Innovation]]></category>
+      <excerpt:encoded><![CDATA[Reflections on running parallel software-and-media enterprises—20DB Productions LLP and eBrands Global Services—since 2013.]]></excerpt:encoded>
+      <content:encoded><![CDATA[<p>Modern creative output increasingly relies on digital distribution, OTT web ecosystems, and collaborative cloud workflows. Bridging software development with audio-visual production empowers independent creators to distribute globally without sacrificing artistic standards.</p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

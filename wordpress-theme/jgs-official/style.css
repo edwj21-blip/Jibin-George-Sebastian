@@ -1,0 +1,24 @@
+/*
+Theme Name: JGS Official Editorial
+Theme URI: https://www.ebrands.in/
+Author: Jibin George Sebastian Brand Team
+Description: Luxurious black-and-gold editorial personal brand theme for Jibin George Sebastian. Supports WordPress Customizer, Custom Post Types (Ventures, Releases, Awards, Media, Enquiries), Elementor Page Builder, WebP, and Open Graph SEO.
+Version: 1.0.0
+Requires at least: 6.2
+Tested up to: 6.7
+Requires PHP: 8.0
+License: GPL-2.0-or-later
+Text Domain: jgs-official
+*/
+
+@import url("assets/css/styles.css");
+
+/* WordPress admin-bar sticky header adjustment */
+body.admin-bar .site-header {
+  top: 32px;
+}
+@media screen and (max-width: 782px) {
+  body.admin-bar .site-header {
+    top: 46px;
+  }
+}
